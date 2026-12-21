@@ -1,5 +1,5 @@
 # adzercms/tbank-business
 
-T-Business bank inflows: invoice payments confirmed from the statement
+Marks invoices paid by the T-Business statement
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
